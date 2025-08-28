@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "782887419097",
+    "project_id": "safepath-5e25b",
+    "storage_bucket": "safepath-5e25b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:782887419097:android:8d9dcaf60cde0292ae92c8",
+        "android_client_info": {
+          "package_name": "com.safepath.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgKPndHu5Sbts1y-t9HyXRjGy3locF3fY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

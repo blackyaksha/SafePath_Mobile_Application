@@ -1,0 +1,37 @@
+{
+    "starting_location_coordinates": [
+        14.6234,
+        121.1741
+    ],
+    "best_route": {
+        "route_id": "cycling_route_kingsville_1",
+        "mode": "cycling",
+        "waypoints": [
+            [
+                14.6234,
+                121.1741
+            ],
+            [
+                14.624,
+                121.1745
+            ],
+            [
+                14.6245,
+                121.175
+            ],
+            [
+                14.625,
+                121.1755
+            ],
+            [
+                14.6259,
+                121.176
+            ]
+        ],
+        "destination_coordinates": [
+            14.6259,
+            121.176
+        ],
+        "distance": 1.2
+    }
+}
